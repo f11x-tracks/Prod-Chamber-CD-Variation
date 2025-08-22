@@ -1,0 +1,27 @@
+# Requirements for Production Chamber CD Variation Dashboard
+# Install using: pip install -r requirements.txt
+
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.20.0
+dash>=2.14.0
+dash-bootstrap-components>=1.4.0
+plotly>=5.15.0
+
+# Data analysis
+statsmodels>=0.14.0
+scipy>=1.9.0
+
+# Data visualization
+plotly-express>=0.4.1
+
+# Excel export
+openpyxl>=3.0.10
+
+# Optional: Database connectivity (if PyUber is available)
+# PyUber  # This would be installed separately if available
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=5.0.0
